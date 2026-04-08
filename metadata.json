@@ -1,0 +1,5 @@
+{
+  "name": "QR Data Hub",
+  "description": "Generate QR codes to store and share data easily.",
+  "requestFramePermissions": []
+}
